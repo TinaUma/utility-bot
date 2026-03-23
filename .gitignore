@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.rag/
+.env
+credentials.json
+.venv/
+.frai/venv/
+data/
+
+# Internal dev framework files (not for public repo)
+CLAUDE.md
+.claude/
+.claude-lib/
+.claude-project/
+.frai/

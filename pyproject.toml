@@ -1,0 +1,14 @@
+[project]
+name = "nikitin-bot"
+version = "0.1.0"
+description = "Telegram bot for monthly utility payments with Google Sheets integration"
+requires-python = ">=3.11"
+dependencies = [
+    "aiogram>=3.10,<4",
+    "gspread>=6.0,<7",
+    "google-auth>=2.0,<3",
+    "python-dotenv>=1.0,<2",
+]
+
+[project.scripts]
+nikitin-bot = "main:main"
